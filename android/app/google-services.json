@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "200839297587",
+    "project_id": "pasarin-29b0c",
+    "storage_bucket": "pasarin-29b0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200839297587:android:073370e84a496cd6f78146",
+        "android_client_info": {
+          "package_name": "com.example.pasarin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIePgyHI7VvWDpBANTt2pLG-rCOtOjIgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
